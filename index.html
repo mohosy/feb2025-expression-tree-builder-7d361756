@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expression Tree Builder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Expression Tree Builder</h1>
+    <p>Type an arithmetic expression like <code>(3+4)*2-5/1</code>.</p>
+
+    <input id="expr" type="text" value="(3+4)*2-5/1" />
+
+    <div class="buttons">
+      <button id="build">build tree</button>
+      <button id="sample">sample</button>
+      <button id="clear">clear</button>
+    </div>
+
+    <section class="output">
+      <h2>Result</h2>
+      <p id="value">Value: --</p>
+      <pre id="tree"></pre>
+      <p id="error"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
